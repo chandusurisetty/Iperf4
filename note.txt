@@ -1,0 +1,24 @@
+1. what is iperf?
+2. how it works?
+3. what tools it uses
+4. different programming style
+languages used ?
+
+
+links----
+https://www.youtube.com/watch?v=FGdiSJakIS4  ---chat app
+https://chatgpt.com/c/670a096a-bdb4-8003-9a37-68c03f0a157c  --chatgpt 
+
+projects
+-----------------
+1. create a simple iperf tool with python socket that can sned and recive string data using python args 
+   structure 
+   -------------
+  traffic -s -txt "data" -p port 
+  traffic -c -p port
+-----------------
+2. extend the project 1 with tcp udp protocals
+-----------------
+3. extend the project with more random data with 1024 data
+----------------
+
